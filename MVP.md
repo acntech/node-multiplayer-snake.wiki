@@ -7,7 +7,7 @@
 * End game screen -> See score + ask for phone/email to enter contest
 * Player stats (high score, current score, kills, deaths)
 
-## Desktop views
+## Game view
 * Spectate mode
 * Show map
 
