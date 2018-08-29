@@ -1,5 +1,5 @@
 # MVP
-## Mobile views
+## Mobile/Player view
 * Choose username
 * Join a game
 * See controls
